@@ -7,9 +7,9 @@
 
 ### Dynamics
 
-- Simple Compressor
+- Simple Compressor: *\fx_dyn_simpleCompressor*
 
 
 ### Spectral
 
-- Reverb
+- Reverb *\fx_spc_reverb*
